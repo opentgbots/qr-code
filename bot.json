@@ -1,0 +1,13 @@
+{
+  "contract": 2,
+  "id": "qr-code",
+  "name": "QR Code",
+  "description": "Turns a link into a QR code that any phone can scan.",
+  "version": "1.0.0",
+  "access": ["owner"],
+  "setup": [],
+  "websites": [],
+  "stores": [],
+  "schedules": {},
+  "reads_all_messages": false
+}
