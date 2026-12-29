@@ -8,15 +8,16 @@
 // `sdk` is provided by the place where the bot runs. `api` talks to Telegram, `InputFile` holds a file that we want to send.
 import { api, InputFile } from 'sdk';
 import { readMessage } from '../lib/content.js';
+import { textsFor } from '../lib/language.js';
 import { qrPng } from '../lib/png.js';
 import { qrCode } from '../lib/qr.js';
-import { PROBLEMS, caption, greeting } from '../lib/texts.js';
 
 /**
  * @param {object} message what Telegram sent: https://core.telegram.org/bots/api#message
  */
 export default async function (message) {
   const chat = { chat_id: message.chat.id };
+  const { PROBLEMS, caption, greeting } = textsFor(message.from); // in the language of the person's Telegram app
 
   // Telegram sends "/start" when someone presses the Start button. Any other command, such as "/help", gets the same answer.
   if (message.text?.startsWith('/')) {

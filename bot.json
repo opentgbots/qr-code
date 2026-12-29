@@ -3,7 +3,7 @@
   "id": "qr-code",
   "name": "QR Code",
   "description": "Turns a link into a QR code that any phone can scan.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "access": ["owner"],
   "setup": [],
   "websites": [],
